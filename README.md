@@ -4,7 +4,7 @@ motion detection | a school project
 ## How to Use?
 1. Download the Packages
 2. Run the code from any compilre app
-3. click "f" for fullscreen, click "t" to start tracking, and "q" to exit the code/shut it down
+3. Click "f" for fullscreen, Click "t" to start tracking, And "q" to exit the code/shut it down
 
 ## ⚙️ Packaging
 
