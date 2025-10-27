@@ -1,6 +1,25 @@
 # Motion-Detector
 motion detection | a school project
 
+## How to Use?
+1. Download the Packages
+2. Run the code from any compilre app
+3. click "f" for fullscreen, click "t" to start tracking, and "q" to exit the code/shut it down
+
+## ⚙️ Packaging
+
+This code requires the following Python packages:
+
+pip install opencv-python imutils
+
+threading — built-in Python module
+
+winsound — built-in on Windows (for sound notifications)
+
+cv2 — handles camera input
+
+imutils — simplifies image resizing and processing
+
 # Security Policy
 Supported Versions
 Version	Supported
@@ -37,20 +56,6 @@ Does not access your microphone.
 Does not connect to the internet or share data externally.
 
 Does not collect personal information of any kind.
-
-## ⚙️ Packaging
-
-This code requires the following Python packages:
-
-pip install opencv-python imutils
-
-threading — built-in Python module
-
-winsound — built-in on Windows (for sound notifications)
-
-cv2 — handles camera input
-
-imutils — simplifies image resizing and processing
 
 ## 📘 Purpose
 
